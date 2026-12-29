@@ -1,3 +1,5 @@
+<a href="https://weond.com"><img align="right" src="https://weond.com/brand/badge/runs-on-weond-dark.svg" alt="Runs on Weond"></a>
+
 # VaultEnc
 
 VaultEnc, parolaları cihazda tutan ve kasayı AES-256-GCM ile şifreleyen bir Electron masaüstü uygulamasıdır. Ana parola veya çözülmüş kasa içeriği herhangi bir uzak servise gönderilmez.
